@@ -194,9 +194,9 @@ provider.** For a household as for a company, in one country as in the next, wit
 
 ## 6. Why free and open
 
-Whoever does business has to keep books. What the law demands of everybody should not be available only for rent. A
-free program does not make bookkeeping free of work, but it takes away the entry fee, for the student with a first
-invoice just as for the club with forty members.
+Whoever does business has to account for it. What the law demands should not be available only for rent. A free
+program does not make bookkeeping free of work, but it takes away the entry fee, for the student with a first invoice
+just as for the club with forty members.
 
 There is a second reason, and it is older than software: books are a matter of trust. A program that computes taxes
 makes statements about the law. If its rules are secret, one can only believe them. If they are open, a tax adviser
@@ -208,14 +208,16 @@ still run in ten years to show an auditor how a figure came about, whatever has 
 It has been said that free accounting software of high quality with everything in it can hardly be sustained: a
 British maker of tax software finds no viable path for it, and points out that earlier free offers disappeared or
 introduced fees [10]. The objection is to be taken seriously. It speaks of products that a company gives away and has
-to pay for. spezado is not a gift from a company that may think better of it. Its code belongs to everyone, the common
-parts are shared with other projects of falkOSS, and what one country's module costs in care can be carried by those
-who need it. Whether that is enough has to be proved in practice, not in a paper.
+to pay for. spezado is free in another sense. Even if its publisher thought better of it one day, everybody could keep
+the program, run it and carry it on; the licence cannot be taken back from what has been published. The common parts
+are shared with other projects of falkOSS, and what one country's module costs in care can be carried by those who
+need it. Whether that is enough has to be proved in practice, not in a paper.
 
-spezado is free software under AGPL-3.0-or-later, published by falkOSS: whoever offers it as a service has to pass on
-their improvements. The apps are under MIT so that they can go into the app stores. There is one edition with
-everything in it, and no telemetry. What somebody earns and spends is nobody else's business, and certainly not the
-program's.
+spezado is published by [falkOSS](https://falkoss.org), which is being founded to work for the common good and
+measures itself against its [manifesto](https://github.com/falkoss/manifesto). It is under AGPL-3.0-or-later: whoever
+offers it as a service has to pass on their improvements. The apps are under MIT so that they can go into the app
+stores. There is one edition with everything in it, and no telemetry. What somebody earns and spends is nobody else's
+business, and certainly not the program's.
 
 ## 7. The name
 
