@@ -141,12 +141,18 @@ is about decisions and not about missing receipts.
 
 **On your own device first.** Books that are on one's own computer are there when the internet is not, when a provider
 closes and when nobody pays any more. A server may help with syncing and with working together. It must not be a
-condition, and what passes through it should be sealed.
+condition, and what passes through it should be sealed. Where a server does have to read the books, because it
+recognises receipts or serves a whole office, those whose books they are should know it and have chosen it.
 
 **One person, many books.** The household, the business, the club, the mother's estate: separate books, because law
 and decency demand it, but one place, one login, one way of working. If a bill belongs partly to one and partly to the
 other, it is split once. And whoever helps others with their books, a tax adviser or a bookkeeper or a daughter, gets
 access to exactly those.
+
+What the law sees as one has to come together again. Somebody with two businesses, a freelance practice and a post as
+managing director has a result for each activity, but one VAT return for everything done independently, and one income
+tax return for the whole person. The program brings these together from the separate books, down to the single
+receipt, without mixing the books. The company stays apart: before the law, it is a person of its own.
 
 **The law is a module.** VAT, forms and deadlines differ from country to country and change every year. They therefore
 belong in parts of their own, which can be read, checked by people who know the law and exchanged, not scattered
