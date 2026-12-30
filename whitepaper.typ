@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "0d98c6b",
+  rev: "c217d00",
 )
 
 #emph[This paper says why spezado exists and what it wants to become. What it can do today is in the #link("https://github.com/spezado/spezado")[main
@@ -174,8 +174,12 @@ In spring the yoga lessons begin. No new program, no new account, one more set o
 the same evening, in the form the law wants. When the VAT return is due, it is there. She looks through it, taps on a
 figure that surprises her, sees the three receipts behind it and sends it off.
 
-Two years later the lessons have become a studio with four employees and a limited company. The books grow with it.
-The first year is still there, with the first invoice.
+Then the income tax return. It brings together the wages from the hospital and the profit from the lessons, each
+traceable to where it came from. The books of the sports club, which she also keeps, are nowhere in it.
+
+Two years later the lessons have become a studio with four employees and a limited company. Before the law it is
+somebody new, and it begins books of its own. That takes an evening, not a new program: what goes over into the
+company is carried over, and the old books, with the first invoice, stay where they were.
 
 The tax adviser works in the same books, from the office, with the tools of the trade, and sees no shoebox at all.
 There is more time for what clients actually come for: advice.
