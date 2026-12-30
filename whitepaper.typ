@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "580dbd1",
+  rev: "05dec4d",
 )
 
 #emph[This paper says why spezado exists and what it wants to become. What it can do today is in the #link("https://github.com/spezado/spezado")[main
@@ -81,8 +81,8 @@ gets a mature tool that asks nothing in return.
 
 Its limits are described in its own wiki. Several people cannot work in the same books at the same time, and it is not
 available on Apple\'s phones and tablets \[14\]. It does not encrypt its files and advises an encrypted file system
-instead \[14\]. It has no connection to ELSTER, the German system for tax filings \[15\]. And although it wants to be as
-quick to use as a cheque book \[11\], one has to think in accounts to get on with it.
+instead \[14\]. Its German wiki knows of no connection to ELSTER, the German system for tax filings \[15\]. And although
+it wants to be as quick to use as a cheque book \[11\], one has to think in accounts to get on with it.
 
 #strong[hledger] and its relatives keep books in a text file that belongs entirely to its owner. hledger promises that the
 same data always gives the same result, and backs this with thousands of tests \[16\]. For people who like working in a
@@ -100,8 +100,11 @@ full accounting for the paid one \[19\]. Both are made for companies that introd
 from a photo, suggests the entry, forecasts the VAT and can be cancelled every month. The version with bookkeeping,
 cash-basis accounts and VAT costs 21.90 euros a month plus VAT at the end of 2026, payroll is extra \[20\]. It treats
 those who leave fairly: they keep reading access for ten years and can export their data; free of charge until further
-notice, as the help page adds \[21\]. One account belongs to one company; whoever starts a second one takes a second
-contract \[22\].
+notice, as the help page adds \[21\]. One account holds one business; whoever has two buys two, and joint tax returns
+have to be put together by hand outside \[22\].
+
+#strong[Installed programs] have not disappeared. The same maker still offers some for Windows, which run on one\'s own
+computer and can add up the VAT of several firms \[23\]. Whoever works on another system is left out.
 
 #strong[DATEV] is regarded as the market leader for tax advisers\' software in Germany \[4\], so many clients meet it without
 having chosen it. It is still a co-operative of the professions and expressly does not belong to the capital market
@@ -110,8 +113,8 @@ adviser, not one for the kitchen table.
 
 Looking at all of them, one notices that the good ones are good for #emph[somebody];: for the one who knows accounting, for
 the one who likes servers, for the company with a budget, for the self-employed with a credit card. A program that is
-easy, that keeps to the law of the country, that belongs to its user and that is there for the household as well as
-for the company is missing.
+easy, that keeps to the law of the country, that belongs to its user, that is there for the household as well as for
+the company, and that sees the one person behind several of them: we have not found it.
 
 == 4. The idea
 <4-the-idea>
@@ -273,5 +276,9 @@ customers. #link("https://techcrunch.com/2024/12/30/bench-to-be-acquired-after-a
 \[21\] Lexware Office, help: data after cancelling.
 #link("https://help.lexware.de/de-form/articles/548281-bleiben-meine-daten-nach-der-kundigung-erhalten")
 
-\[22\] Lexware Office, help: moving to a new account.
-#link("https://help.lexware.de/de-form/articles/662043-accountwechsel-mit-deinen-daten-in-einen-neuen-lexware-office-account-umziehen")
+\[22\] Lexware Office, help: several companies in one account.
+#link("https://help.lexware.de/de-form/articles/547978-kann-ich-mehrere-firmen-in-einem-account-verwalten")
+
+\[23\] Lexware, handbook 2026 for #emph[buchhaltung] and #emph[financial office];, \"Konsolidierte Umsatzsteuer-Voranmeldung\".
+#link("https://www.lexware.de/fileadmin/support/handbuecher/2026/handbuch_buchhaltung_financialoffice.pdf");; system
+requirements: #link("https://www.lexware.de/systemvoraussetzungen/")
