@@ -4,11 +4,11 @@
 #show: spezado.with(
   title: "spezado",
   subtitle: [Free accounting for everyone],
-  version: "0.1",
+  version: "0.2",
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "9c6be34",
+  rev: "820f043",
 )
 
 #emph[This paper says why spezado exists and what it wants to become. What it can do today is in the #link("https://github.com/spezado/spezado")[main
@@ -228,9 +228,13 @@ SPEZo + ADO → spezado
 
 #emph[spezado] is Esperanto. #emph[Spezo] is turnover -- money coming in and going out (#emph[enspezo];, income; #emph[elspezo];,
 expenditure) -- and #emph[-ado] makes it an ongoing action: spezado is the turnover that goes on all year, and what an
-accounting program keeps track of. Its protocol, librotenado, is Esperanto for bookkeeping. Esperanto belongs to no
-nation and takes its roots mostly from European languages -- fitting for software that keeps books across Europe. Say
-#emph[spe-ZA-do];.
+accounting program keeps track of. The dictionary explains #emph[spezo] as taking in or paying out money \[24\]. Its
+protocol, librotenado, is Esperanto for bookkeeping. Esperanto belongs to no nation and takes its roots mostly from
+European languages -- fitting for software that keeps books across Europe. Say #emph[spe-ZA-do];.
+
+The mark shows two folder spines side by side, equal in size: debit and credit, the two sides of one set of books.
+Their labels have a perforated edge, like a receipt torn off a pad. That is where bookkeeping begins, with a receipt
+and a folder to put it in.
 
 == Sources
 <sources>
@@ -294,3 +298,5 @@ customers. #link("https://techcrunch.com/2024/12/30/bench-to-be-acquired-after-a
 \[23\] Lexware, handbook 2026 for #emph[buchhaltung] and #emph[financial office];, \"Konsolidierte Umsatzsteuer-Voranmeldung\".
 #link("https://www.lexware.de/fileadmin/support/handbuecher/2026/handbuch_buchhaltung_financialoffice.pdf");; system
 requirements: #link("https://www.lexware.de/systemvoraussetzungen/")
+
+\[24\] Reta Vortaro, the free Esperanto dictionary, article #emph[spez/o];. #link("https://www.reta-vortaro.de/revo/art/spez.html")

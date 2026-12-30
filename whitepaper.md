@@ -1,7 +1,7 @@
 ---
 title: spezado
 subtitle: "Free accounting for everyone"
-version: 0.1
+version: 0.2
 status: Draft
 ---
 > [!NOTE]
@@ -227,9 +227,13 @@ SPEZo + ADO → spezado
 
 *spezado* is Esperanto. *Spezo* is turnover – money coming in and going out (*enspezo*, income; *elspezo*,
 expenditure) – and *-ado* makes it an ongoing action: spezado is the turnover that goes on all year, and what an
-accounting program keeps track of. Its protocol, librotenado, is Esperanto for bookkeeping. Esperanto belongs to no
-nation and takes its roots mostly from European languages – fitting for software that keeps books across Europe. Say
-*spe-ZA-do*.
+accounting program keeps track of. The dictionary explains *spezo* as taking in or paying out money [24]. Its
+protocol, librotenado, is Esperanto for bookkeeping. Esperanto belongs to no nation and takes its roots mostly from
+European languages – fitting for software that keeps books across Europe. Say *spe-ZA-do*.
+
+The mark shows two folder spines side by side, equal in size: debit and credit, the two sides of one set of books.
+Their labels have a perforated edge, like a receipt torn off a pad. That is where bookkeeping begins, with a receipt
+and a folder to put it in.
 
 ## Sources
 
@@ -293,6 +297,8 @@ customers. <https://techcrunch.com/2024/12/30/bench-to-be-acquired-after-abruptl
 [23] Lexware, handbook 2026 for *buchhaltung* and *financial office*, "Konsolidierte Umsatzsteuer-Voranmeldung".
 <https://www.lexware.de/fileadmin/support/handbuecher/2026/handbuch_buchhaltung_financialoffice.pdf>; system
 requirements: <https://www.lexware.de/systemvoraussetzungen/>
+
+[24] Reta Vortaro, the free Esperanto dictionary, article *spez/o*. <https://www.reta-vortaro.de/revo/art/spez.html>
 
 ---
 
