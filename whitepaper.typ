@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "a8bb517",
+  rev: "845a10a",
 )
 
 #emph[This paper says why spezado exists and what it wants to become. What it can do today is in the #link("https://github.com/spezado/spezado")[main
@@ -24,7 +24,7 @@ All of them ask the same questions: What came in? What went out? What is left, a
 office?
 
 But they are treated as if they had nothing in common. For the couple there are budgeting apps. For the yoga lessons
-there is an online service with a monthly price. The company goes to a tax adviser, whose software it never gets to
+there is an online service with a monthly price. The company goes to a tax adviser, whose software it seldom gets to
 see. The club keeps its spreadsheet. Whoever moves from one of these worlds into the next starts over: new program,
 new terms, new account, and the old figures stay where they were.
 
@@ -32,9 +32,12 @@ Many people live in several of these worlds at once. The nurse has a household, 
 treasurer. Her internet bill belongs partly to the one and partly to the other. That makes three programs for one
 kitchen table.
 
-And the tool is hardly a free choice. A business has to keep books, whether it earns well or not, and in Germany it
-has to keep them for ten years \[1\]. If the program for this is rented, a duty turns into a standing payment, and one\'s
-own past becomes something one has access to as long as somebody else provides it.
+And once a year some of it has to come together again. In Germany the tax office wants one income tax return for the
+whole person \[1\], whatever number of programs the figures are in. The adding up is left to the person.
+
+And the tool is hardly a free choice. A business has to record what it earns and spends, whether it earns well or not,
+and in Germany it has to keep these records for ten years \[2\]. If the program for this is rented, a duty turns into a
+standing payment, and one\'s own past becomes something one has access to as long as somebody else provides it.
 
 So bookkeeping has become what it need not be: something people are afraid of, pay for and hand over, although it is
 about their own money.
@@ -43,17 +46,17 @@ about their own money.
 <2-how-it-came-to-this>
 Counting money was among the first things computers did outside science. In November 1951 the LEO, a computer built by
 the British tea-shop company J. Lyons, took over the calculation of what the ingredients of its bread and cakes cost.
-Payroll and invoices followed \[2\]. It was a machine for a large company, not for the baker around the corner.
+Payroll and invoices followed \[3\]. It was a machine for a large company, not for the baker around the corner.
 
 In Germany the small firms got there by joining together. In 1966, 65 tax agents in the Nuremberg area founded a
-co-operative, DATEV, to do their clients\' bookkeeping by computer \[3\]. It was a clever answer to a time in which
+co-operative, DATEV, to do their clients\' bookkeeping by computer \[4\]. It was a clever answer to a time in which
 nobody could afford a computer alone. It also shaped a habit that lasts: the client brings the receipts, and the books
 are kept somewhere else.
 
 Then the computer came onto the desk. VisiCalc, the first spreadsheet for personal computers, appeared in 1979 and
-looked so much like the paper sheets of bookkeepers that it made sense to them at once \[4\]. Quicken brought household
-finances onto the PC in 1984 \[5\]. For the first time, ordinary people had their books at home, in a program they had
-bought, in a file that was theirs. In the late nineties free software joined in with GnuCash \[6\].
+looked so much like the paper sheets of bookkeepers that it made sense to them at once \[5\]. Quicken brought household
+finances onto the PC in 1984 \[6\]. For the first time, ordinary people had their books at home, in a program they had
+bought, in a file that was theirs. In the late nineties free software joined in with GnuCash \[7\].
 
 After that the way led out of the house again. Programs became services: no installation, always up to date, usable
 from everywhere, and the tax adviser can look in. These are real advantages, and they explain the success. What
@@ -63,46 +66,46 @@ one is subscribed to it.
 What that can mean was seen on 27 December 2024. Bench, a North American bookkeeping service, told its customers that
 its platform was no longer accessible from that day on; they were to get a chance to download their data later. It had
 advertised with more than 35,000 customers. Among those affected was a founder who had long stopped using the service,
-but whose tax documents of several years were still there \[7\]. Three days later a buyer was found and access was
-promised again \[8\]. It ended lightly. But for three days, just before the tax season, businesses were locked out of
+but whose tax documents of several years were still there \[8\]. Three days later a buyer was found and access was
+promised again \[9\]. It ended lightly. But for three days, just before the tax season, businesses were locked out of
 their own books. A representative of the British software makers\' association put the position in the United Kingdom
-in one sentence: the buyer bears the risk \[9\].
+in one sentence: the buyer bears the risk \[10\].
 
 == 3. What there is today
 <3-what-there-is-today>
 #strong[GnuCash] is the classic of free accounting: true double-entry bookkeeping for private persons and small businesses,
-on Linux, macOS and Windows, developed entirely by volunteers \[10\]. It knows several currencies, shares, customers and
-invoices, and it was, by its own account, the first free program to speak the German home-banking protocol \[11\].
-Templates for German charts of accounts exist, too \[12\]. Whoever knows bookkeeping and works alone on one computer
+on Linux, macOS and Windows, developed entirely by volunteers \[11\]. It knows several currencies, shares, customers and
+invoices, and it was, by its own account, the first free program to speak the German home-banking protocol \[12\].
+Templates for German charts of accounts exist, too \[13\]. Whoever knows bookkeeping and works alone on one computer
 gets a mature tool that asks nothing in return.
 
 Its limits are described in its own wiki. Several people cannot work in the same books at the same time, and it is not
-available on Apple\'s phones and tablets \[13\]. It does not encrypt its files and advises an encrypted file system
-instead \[13\]. It has no connection to ELSTER, the German system for tax filings \[14\]. And although it wants to be as
-quick to use as a cheque book \[10\], one has to think in accounts to get on with it.
+available on Apple\'s phones and tablets \[14\]. It does not encrypt its files and advises an encrypted file system
+instead \[14\]. It has no connection to ELSTER, the German system for tax filings \[15\]. And although it wants to be as
+quick to use as a cheque book \[11\], one has to think in accounts to get on with it.
 
 #strong[hledger] and its relatives keep books in a text file that belongs entirely to its owner. hledger promises that the
-same data always gives the same result, and backs this with thousands of tests \[15\]. For people who like working in a
+same data always gives the same result, and backs this with thousands of tests \[16\]. For people who like working in a
 text editor there is hardly anything more dependable. For the treasurer with the shoebox it is no answer.
 
 #strong[Firefly III] looks after personal finances, imports data from very many banks and contacts no other server unless
 it is told to. It says itself whom it is for: people who are a bit tech-savvy and do not mind tinkering with servers
-of their own \[16\].
+of their own \[17\].
 
 #strong[ERPNext] and #strong[Odoo] come from the other end. ERPNext is free software under the GPL, covers a whole company from
-the warehouse to the accounts and calls itself 100 % open source \[17\]. Odoo has a free edition, too, but keeps its
-full accounting for the paid one \[18\]. Both are made for companies that introduce a system, not for a household.
+the warehouse to the accounts and calls itself 100 % open source \[18\]. Odoo has a free edition, too, but keeps its
+full accounting for the paid one \[19\]. Both are made for companies that introduce a system, not for a household.
 
 #strong[Lexware Office] stands here for the online services, of which there are many. It is easy to use, reads receipts
 from a photo, suggests the entry, forecasts the VAT and can be cancelled every month. The version with bookkeeping,
-cash-basis accounts and VAT costs 21.90 euros a month plus VAT at the end of 2026, payroll is extra \[19\]. It treats
+cash-basis accounts and VAT costs 21.90 euros a month plus VAT at the end of 2026, payroll is extra \[20\]. It treats
 those who leave fairly: they keep reading access for ten years and can export their data; free of charge until further
-notice, as the help page adds \[20\]. One account belongs to one company; whoever starts a second one takes a second
-contract \[21\].
+notice, as the help page adds \[21\]. One account belongs to one company; whoever starts a second one takes a second
+contract \[22\].
 
-#strong[DATEV] is regarded as the market leader for tax advisers\' software in Germany \[3\], so many clients meet it without
+#strong[DATEV] is regarded as the market leader for tax advisers\' software in Germany \[4\], so many clients meet it without
 having chosen it. It is still a co-operative of the professions and expressly does not belong to the capital market
-\[3\]. Its software is made for those who keep books for others, and it does that thoroughly. It is a tool for the
+\[4\]. Its software is made for those who keep books for others, and it does that thoroughly. It is a tool for the
 adviser, not one for the kitchen table.
 
 Looking at all of them, one notices that the good ones are good for #emph[somebody];: for the one who knows accounting, for
@@ -192,7 +195,7 @@ still run in ten years to show an auditor how a figure came about, whatever has 
 
 It has been said that free accounting software of high quality with everything in it can hardly be sustained: a
 British maker of tax software finds no viable path for it, and points out that earlier free offers disappeared or
-introduced fees \[9\]. The objection is to be taken seriously. It speaks of products that a company gives away and has
+introduced fees \[10\]. The objection is to be taken seriously. It speaks of products that a company gives away and has
 to pay for. spezado is not a gift from a company that may think better of it. Its code belongs to everyone, the common
 parts are shared with other projects of falkOSS, and what one country\'s module costs in care can be carried by those
 who need it. Whether that is enough has to be proved in practice, not in a paper.
@@ -218,54 +221,57 @@ nation and takes its roots mostly from European languages -- fitting for softwar
 <sources>
 Web pages retrieved on 2026-12-29 and 2026-12-30.
 
-\[1\] Abgabenordnung, § 147 (3): ten years for books, eight for booking documents.
+\[1\] Einkommensteuergesetz, § 2 (1): the kinds of income that are taxed together.
+#link("https://www.gesetze-im-internet.de/estg/__2.html")
+
+\[2\] Abgabenordnung, § 147 (3): ten years for books, eight for booking documents.
 #link("https://www.gesetze-im-internet.de/ao_1977/__147.html")
 
-\[2\] Wikipedia, #emph[LEO (computer)];. #link("https://en.wikipedia.org/wiki/LEO_(computer)")
+\[3\] Wikipedia, #emph[LEO (computer)];. #link("https://en.wikipedia.org/wiki/LEO_(computer)")
 
-\[3\] DATEV, history of the co-operative.
+\[4\] DATEV, history of the co-operative.
 #link("https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/geschichte");; its position in the
 market: Wikipedia (German), #emph[DATEV];, #link("https://de.wikipedia.org/wiki/DATEV")
 
-\[4\] Wikipedia, #emph[VisiCalc];. #link("https://en.wikipedia.org/wiki/VisiCalc")
+\[5\] Wikipedia, #emph[VisiCalc];. #link("https://en.wikipedia.org/wiki/VisiCalc")
 
-\[5\] Wikipedia, #emph[Quicken];. #link("https://en.wikipedia.org/wiki/Quicken")
+\[6\] Wikipedia, #emph[Quicken];. #link("https://en.wikipedia.org/wiki/Quicken")
 
-\[6\] Wikipedia, #emph[GnuCash];. #link("https://en.wikipedia.org/wiki/GnuCash")
+\[7\] Wikipedia, #emph[GnuCash];. #link("https://en.wikipedia.org/wiki/GnuCash")
 
-\[7\] TechCrunch, #emph[Bench shuts down, leaving thousands of businesses without access to accounting and tax docs];, 27 December
+\[8\] TechCrunch, #emph[Bench shuts down, leaving thousands of businesses without access to accounting and tax docs];, 27 December
 \2024.
 #link("https://techcrunch.com/2024/12/27/bench-shuts-down-leaving-thousands-of-businesses-without-access-to-accounting-and-tax-docs/")
 
-\[8\] TechCrunch, #emph[Bench to be acquired after abruptly shutting down];, 30 December 2024. The buyer later spoke of about 12,000
+\[9\] TechCrunch, #emph[Bench to be acquired after abruptly shutting down];, 30 December 2024. The buyer later spoke of about 12,000
 customers. #link("https://techcrunch.com/2024/12/30/bench-to-be-acquired-after-abruptly-shutting-down/")
 
-\[9\] ICAEW, #emph[Cloud accounting software: lessons from failure of Bench];, April 2025.
+\[10\] ICAEW, #emph[Cloud accounting software: lessons from failure of Bench];, April 2025.
 #link("https://www.icaew.com/insights/viewpoints-on-the-news/2025/apr-2025/cloud-accounting-software-lessons-from-failure-of-bench")
 
-\[10\] GnuCash, start page. #link("https://www.gnucash.org/")
+\[11\] GnuCash, start page. #link("https://www.gnucash.org/")
 
-\[11\] GnuCash, features. #link("https://www.gnucash.org/features.phtml")
+\[12\] GnuCash, features. #link("https://www.gnucash.org/features.phtml")
 
-\[12\] GnuCash wiki, SKR 04 (German). #link("https://wiki.gnucash.org/wiki/De/SKR04")
+\[13\] GnuCash wiki, SKR 04 (German). #link("https://wiki.gnucash.org/wiki/De/SKR04")
 
-\[13\] GnuCash wiki, FAQ (simultaneous use, iOS and iPadOS, encryption). #link("https://wiki.gnucash.org/wiki/FAQ")
+\[14\] GnuCash wiki, FAQ (simultaneous use, iOS and iPadOS, encryption). #link("https://wiki.gnucash.org/wiki/FAQ")
 
-\[14\] GnuCash wiki, German FAQ (ELSTER). #link("https://wiki.gnucash.org/wiki/De/FAQ")
+\[15\] GnuCash wiki, German FAQ (ELSTER). #link("https://wiki.gnucash.org/wiki/De/FAQ")
 
-\[15\] hledger, start page. #link("https://hledger.org/")
+\[16\] hledger, start page. #link("https://hledger.org/")
 
-\[16\] Firefly III, documentation, introduction.
+\[17\] Firefly III, documentation, introduction.
 #link("https://docs.firefly-iii.org/explanation/firefly-iii/about/introduction/")
 
-\[17\] ERPNext, README. #link("https://github.com/frappe/erpnext")
+\[18\] ERPNext, README. #link("https://github.com/frappe/erpnext")
 
-\[18\] Odoo, comparison of the editions (\"Comprehensive Accounting\"). #link("https://www.odoo.com/page/editions")
+\[19\] Odoo, comparison of the editions (\"Comprehensive Accounting\"). #link("https://www.odoo.com/page/editions")
 
-\[19\] Lexware Office, prices. #link("https://www.lexware.de/preise/")
+\[20\] Lexware Office, prices. #link("https://www.lexware.de/preise/")
 
-\[20\] Lexware Office, help: data after cancelling.
+\[21\] Lexware Office, help: data after cancelling.
 #link("https://help.lexware.de/de-form/articles/548281-bleiben-meine-daten-nach-der-kundigung-erhalten")
 
-\[21\] Lexware Office, help: moving to a new account.
+\[22\] Lexware Office, help: moving to a new account.
 #link("https://help.lexware.de/de-form/articles/662043-accountwechsel-mit-deinen-daten-in-einen-neuen-lexware-office-account-umziehen")
