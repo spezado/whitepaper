@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "845a10a",
+  rev: "580dbd1",
 )
 
 #emph[This paper says why spezado exists and what it wants to become. What it can do today is in the #link("https://github.com/spezado/spezado")[main
@@ -55,21 +55,21 @@ are kept somewhere else.
 
 Then the computer came onto the desk. VisiCalc, the first spreadsheet for personal computers, appeared in 1979 and
 looked so much like the paper sheets of bookkeepers that it made sense to them at once \[5\]. Quicken brought household
-finances onto the PC in 1984 \[6\]. For the first time, ordinary people had their books at home, in a program they had
-bought, in a file that was theirs. In the late nineties free software joined in with GnuCash \[7\].
+finances onto the PC in 1984 \[6\]. Now ordinary people had their books on a computer of their own, in a program they
+had bought, in a file that was theirs. In the late nineties free software joined in with GnuCash \[7\].
 
 After that the way led out of the house again. Programs became services: no installation, always up to date, usable
 from everywhere, and the tax adviser can look in. These are real advantages, and they explain the success. What
-changed along the way was hardly noticed. The books are no longer in the house. One no longer owns the program either,
-one is subscribed to it.
+changed along the way is easily overlooked. The books are no longer in the house. One no longer owns the program
+either, one is subscribed to it.
 
 What that can mean was seen on 27 December 2024. Bench, a North American bookkeeping service, told its customers that
 its platform was no longer accessible from that day on; they were to get a chance to download their data later. It had
 advertised with more than 35,000 customers. Among those affected was a founder who had long stopped using the service,
 but whose tax documents of several years were still there \[8\]. Three days later a buyer was found and access was
-promised again \[9\]. It ended lightly. But for three days, just before the tax season, businesses were locked out of
-their own books. A representative of the British software makers\' association put the position in the United Kingdom
-in one sentence: the buyer bears the risk \[10\].
+promised again \[9\]. This time somebody stepped in. But for three days, just before the tax season, businesses were
+locked out of their own books. A representative of the British software makers\' association put the position in the
+United Kingdom in one sentence: the buyer bears the risk \[10\].
 
 == 3. What there is today
 <3-what-there-is-today>
